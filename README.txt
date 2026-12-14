@@ -6,7 +6,7 @@ Your task is to create a compelling match that ends 2-1 or 1-2. You must design 
 
 You are permitted to use C++ lightly, but Blueprint-only is preferred. You are allowed to use engine plugins (such as JSON Blueprint Utilities) but no third party assets are allowed.
 
-Please push changes frequently as we are assessing general workflows just as much as final results.
+Please add MM-harry as a collaborator, clone the repo, then push changes frequently as we are assessing general workflows just as much as final results.
 
 Generative AI is not permitted.
 
