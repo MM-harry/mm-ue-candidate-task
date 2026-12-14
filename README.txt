@@ -1,4 +1,4 @@
-Motion Marble Candidate Task for external runtime data communication in Unreal Engine.
+Motion Marble Candidate Task for external runtime data communication in Unreal Engine. The project was created in 5.6, though you are welcome to use any version.
 
 The project contains a football pitch, a ball, two teams of three players and 2 goals.
 
